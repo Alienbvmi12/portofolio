@@ -1,0 +1,6 @@
+Color Palette
+-offwhite: #F4F3EF
+-mint: #99CABF
+-charcoal: #292829
+-slate: #495E62
+-tan: #B27D57

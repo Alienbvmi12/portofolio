@@ -1,0 +1,57 @@
+Hello everyone, I’m Muhammad Rayhan Fathurrakhman, a full-stack developer.
+
+I have 3 years of experience in software development. I usually work on various types of software projects, including web applications (back-end and front-end), Android apps, and machine learning. That said, my expertise is primarily focused on the back-end—or the behind-the-scenes business processes.
+
+I’m a computer science student. I’m very interested in technological advancements, particularly the development of generative AI, which is now beginning to lead toward AGI. Therefore, my future career focus will be in the fields of data science and generative AI development.
+
+
+List Projek:
+
+-CPU Price Prediction - Linear regression program for predicting CPU prices: https://colab.research.google.com/drive/1o76Rp-faIYCZmq0zecunPiAVZJlxoRJR?usp=sharing
+-Politic Sentiment Analysis - A sentiment analysis program for classifying the sentiment of political comments in Indonesia: https://colab.research.google.com/drive/1ergHU3T-awmOONQ5-P1nlYLYSDiY_ipS?usp=sharing
+-GDP Prediction - Linear regression program for predicting certain country GDP by their corruption perception index: https://colab.research.google.com/drive/1nhgIwgZSyEl-Mln0xLkkTcxpRsRiY44v?usp=sharing
+-Weapon Detection - Deep learning model for detecting and classifying weapons using the YOLOv8 and RT-DETR architectures: https://drive.google.com/file/d/1_kx7N5fKPCm4kSAWdHYp01V87rf8RLPj/view?usp=sharing
+-SVARA - An Mobile app for detecting potential heart disease. Powered by a deep learning model for heart sound classification using the ResNet18 architecture: https://github.com/Boejang09/SVARA; https://drive.google.com/file/d/1Q01qHO1L-1dhEt8ADV7qfs2M-MHdhqhB/view?usp=sharing
+-PSAB - A real-time monitoring system for river cleanliness and clean water conditions: https://github.com/Anggiarahma/psab_neuro
+-LingkunganKu - A public complaint platform for reporting environmental issues nearby: https://github.com/RioAdrna/LingkunganKu
+-K-Sir: A simple web-based point-of-sale application: https://github.com/Alienbvmi12/ujikom2024
+-Infomotor: Android-based motorcycle specifications catalog app: https://github.com/cenahcoid/infomotor_android
+-Anime List - Web based application to list anime and favorite anime character: https://github.com/Alienbvmi12/web-anime-list-seme
+-Sikemas - Android-based digital neighborhood watch app: https://github.com/Alienbvmi12/sikemas-android
+
+Stack and tool:
+-HTML
+-CSS
+-PHP
+-Javascript
+-Laravel
+-Bootstrap
+-Node js
+-Python
+-PyTorch
+-Scikit Learn 
+-C
+-C++
+-C#
+-VB.NET
+-Java
+-Kotlin
+-Jetpack Compose
+
+-MySQL
+-Android Studio
+-Git
+-Github
+-Visual Studio Code
+-Visual Studio
+-Google Colabs
+-Linux CLI
+
+
+Contact:
+-Email: rayfathur2006@gmail.com
+-Location: Bandung, West Java, Indonesia
+-GitHub: https://github.com/Alienbvmi12
+-Instagram: https://www.instagram.com/alien_bvmi12/
+-Kaggle: https://www.kaggle.com/alienbvmi12
+-Linkedin: https://www.linkedin.com/in/muhammad-rayhan-fathurrakhman-9982842a7/
